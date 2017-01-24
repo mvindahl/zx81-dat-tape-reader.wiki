@@ -1,3 +1,7 @@
+User manual will appear here
+
+---
+
 # Improvement ideas
 I probably won't be doing a lot of these since it's a very much a side project. Still, to give some sense of direction, here we go ...
 
