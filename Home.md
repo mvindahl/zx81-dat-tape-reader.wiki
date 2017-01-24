@@ -4,8 +4,6 @@ I probably won't be doing a lot of these since it's a very much a side project. 
 ## Functionality
 These should both be done
 - Implement support for saving directly to TZX format
-- Implement defaults for zero and one bit run lengths; we have a good idea about those from the format specs
-- Provide defaults for offset and run length if unspecified, to make it easier to add bits. Details to follow ..
 
 ## Code & Architecture
 - Split JS and CSS away from the HTML file
