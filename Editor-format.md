@@ -1,4 +1,3 @@
-## Editor format:
 Each line represents a burst of 3.2KHz pulses. There are three recognized formats:
 
 - [bit value] [offset]:[length]
